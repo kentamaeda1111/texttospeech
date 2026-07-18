@@ -1,0 +1,36 @@
+kid[neutral]: In this episode: why did the great migration of the Germanic peoples happen? And how did that migration change the Roman world? The key to understanding all of this is the Coronation of Charlemagne — once you grasp what it truly means, everything clicks. Because it's where three threads intersect: the Roman Empire, the Germanic peoples, and Christianity. So let's break down exactly what the Coronation of Charlemagne means. First — why did the great migration happen? In the late 4th century, out on the steppes of southern Russia—
+hun_a[complaining]: There has to be somewhere better than this freezing place!
+hun_b[eager]: Oh — over there looks promising! Westward! Let's head west!
+kid[neutral]: And so the Huns surged into the European world!
+hun_a[triumphant, shouting]: CHARGE!!
+germanic_peoples[alarmed, shouting]: The Huns are terrifyingly strong!! This is bad — we need to push into the Roman Empire!
+kid[neutral]: And so, pushed forward by the Huns, the Germanic peoples surged across Europe, founding one kingdom after another as they went.
+germanic_peoples[aggressive, shouting]: Out of our way!! What is this place — the Western Roman Empire?! The Huns are right on our heels!! We're founding a Germanic kingdom right here!
+kid[neutral]: And so the great migration of the Germanic peoples began.
+roman_a[panicked]: They just keep pouring in — more and more Germanic peoples!! We're done for!!
+kid[neutral]: And so the Western Roman Empire fell with surprising speed. The Germanic peoples founded kingdom after kingdom across Western Europe. Among them, one rose above all the rest: the Frankish Kingdom. The Franks — one of the Germanic peoples — founded their kingdom in what is now France, and would go on to become the most powerful force in Western Europe. And the Franks were also politically shrewd — because the Frankish Kingdom drew close to Christianity.
+pig[puzzled]: Huh? Why would the Frankish Kingdom suddenly get close to Christianity? The Western Roman Empire is gone — didn't Christianity disappear along with it?
+kid[explaining]: Good question. Let's untangle Christianity's situation here. Before the Roman Empire split in two under Diocletian, the empire already had numerous Christian churches scattered across it. Among them, two had become especially powerful: the Church of Rome and the Church of Constantinople. When the Roman Empire then split east and west, the Church of Rome aligned with the Western Roman Empire, while the Church of Constantinople aligned with the Eastern Roman Empire. The Western Roman Empire then fell to the Germanic peoples — but the Church of Rome survived. The problem was that the Western Roman Empire, which had once funded and supported missionary work, was now gone. And yet, the people who had lived in the Western Roman Empire still believed in Christianity. That's exactly what the Frankish Kingdom noticed.
+frankish_a[reporting]: So apparently, in this fallen Western Roman Empire, everyone still seems to follow this religion called Christianity!
+frankish_a[continuing]: And it sounds like the Pope of the highly authoritative Church of Rome is having quite a hard time finding new patrons!
+charlemagne[thinking aloud]: Hmm? Christianity? ...I see. Well, if we suddenly impose our rule on the people of the old Western Rome, they might rebel. So — from now on, the Frankish Kingdom will convert to Christianity, and we'll get close to this Pope of theirs.
+roman_a[grudgingly]: Ugh, being ruled by the Franks is irritating — but if they're converting to Christianity too... I suppose we can accept their rule.
+kid[neutral]: And so the Frankish Kingdom laid the foundation to become the dominant power of Western Europe.
+pig[nodding]: I see — so this is where Christianity becomes really important.
+kid[neutral]: Exactly. Christianity kept getting used more and more for political purposes — and at the same time, a major schism was also beginning to form within Christianity itself.
+pig[curious]: A major schism?
+roman_a[frustrated, reporting]: Your Holiness! We've been trying to teach Christianity to these Germanic peoples, but they can't read, and their language and customs are completely different — they just don't understand anything we say...
+germanic_a[genuinely confused]: Uh... seriously, I have no idea what you're saying!
+pope[troubled]: Hmm... this is a real problem. It goes against the rules, but — should we use icons?
+roman_a[uneasy]: I-icons? Those were banned because their imagery might unduly sway believers' faith — are you sure about this?
+pope[resigned]: I'm afraid I have no choice... given the circumstances.
+eastern_patriarch[confrontational]: Hold on, Pope — that's against the rules!! Teach Christianity properly, the way it's supposed to be done!
+pope[firm]: You're the Patriarch of the Eastern Roman Empire — easy for you to say. Over here, the Western Roman Empire is gone, and we need to reach the Germanic peoples as quickly as possible. From now on, we'll call our branch of Christianity "Catholic" — meaning universal, for all people.
+eastern_patriarch[resolute]: Oh, is that so. Well, if you're calling yourselves "Catholic," then we'll call ourselves "Greek Orthodox" — meaning we spread Christianity the correct and proper way.
+kid[neutral]: And so the Frankish Kingdom, heir to the former Western Roman Empire, became Roman Catholic, while the Byzantine Empire — the Eastern Roman Empire — became Greek Orthodox, and the two stood in opposition. Backed by this history, Roman Catholic Christianity made use of icons to spread and take root within the Frankish Kingdom.
+roman_a[reflective]: It's been chaos since the Germanic invasions — the Western Roman Empire is gone, and we even worried whether we had any purpose left. But somehow, as Roman Catholicism, we've managed to find our footing in this Frankish Kingdom.
+pope[scheming slightly]: In that case — to strengthen our ties with the Frankish Kingdom even further — why don't we crown the Frankish king, Charlemagne?
+roman_a[curious]: Your Holiness — what would it actually mean to crown him?
+pope[calmly]: Well, essentially — it means recognizing the Frankish Kingdom as the new Roman Empire.
+pig[working through it]: Okay, I'm getting a bit confused... So first there was the Roman Empire, and the Church of Rome was part of it... then it split east and west because it got too big... then the Franks invaded the Western Roman Empire and built the Frankish Kingdom... and now the Pope wants to get close to the Frankish Kingdom, so he's using Christianity to recognize the Frankish Kingdom as the Western Roman Empire? Is that it?
+kid[affirming]: Exactly right. The act of the Pope crowning Charlemagne is called the Coronation of Charlemagne — and understanding what that truly means is what unlocks the whole interconnected relationship between the Roman Empire, Christianity, and the Germanic peoples. And so the Frankish Kingdom earned recognition from the Pope himself — but after Charlemagne, in his grandsons' generation, they fought each other over territory, and the Frankish Kingdom declined, eventually splitting into what are now Germany, France, and Italy. And then, into this medieval Europe dominated by the Germanic peoples, something emerged to exert an even greater dominance. Surprisingly — the Catholic Church itself.

@@ -1,0 +1,24 @@
+kid[neutral]: Let me tell you about the history of this kingdom.
+pig[excited]: Oh wow, really? Tell me everything!
+kid[annoyed]: I was getting to that, just wait a second.
+pig[whining]: Come on, come on, I can't wait any longer!
+kid[angry]: Will you just be patient for once?!
+pig[scared]: O-okay, okay, I'm sorry!
+kid[furious, shouting]: I said WAIT! Why don't you ever listen to me?!
+pig[crying]: I'm sorry... I didn't mean to upset you...
+kid[calm]: ...Sorry, I got a little carried away there.
+pig[relieved]: Phew, okay good, you scared me for a second.
+kid[sarcastic]: Oh sure, because I'm just SO scary.
+pig[laughing]: Hahaha, okay fair enough!
+kid[whispering]: Okay, but seriously, keep this part a secret...
+pig[curious, hushed]: Ooh, a secret? Tell me, tell me!
+kid[dramatic]: It all began on a dark and stormy night...
+pig[gasping]: No way! What happened next?!
+kid[proud]: And that's how the kingdom was saved.
+pig[amazed]: That's incredible! You're like a walking history book!
+kid[smug]: Well, I do try my best.
+pig[mocking]: Yeah, yeah, don't let it go to your head.
+kid[mildly irritated]: Hey now, that's a little rude.
+pig[apologetic]: Sorry, sorry, I'm just messing with you!
+kid[tired, sighing]: Alright, that's enough history for today.
+pig[disappointed]: Awww, already? I wanted to hear more!

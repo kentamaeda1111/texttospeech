@@ -1,0 +1,156 @@
+
+[00:00:00:03 - 00:00:29:17]
+**kid[neutral]**: In early modern Europe, as the authority of the Catholic Church kept crumbling, three major shifts emerged. First: the Age of Discovery, as Europeans sailed out into the wider world. Second: the Renaissance, a return to the ideals of ancient Rome. Third: the Reformation, born directly out of Christianity's fall from grace. So why did the Age of Discovery happen? What exactly was the Renaissance trying to bring back? And what was this Reformation that grew out of a crumbling Church? Let's dive into all three.
+
+[00:00:30:19 - 00:00:39:26]
+**roman_a[thoughtful]**: The Crusades really did weaken the Catholic Church's authority — on the surface, it looks like the whole campaign was just a total failure. But actually... [pause] something unexpected happened instead: trade across Europe exploded.
+
+[00:00:39:26 - 00:01:31:10]
+**roman_b[intrigued]**: Exactly. All those roads that got built along the Crusader routes? They're fully developed now, and the cities along them are doing booming business in military goods and supplies. And get this — I've heard that port cities like Venice and Genoa are thriving off the spice and silk trade with Asia. Some merchants are even talking about finding entirely new continents.
+
+**kid[neutral]**: The scene shifts to Portugal...
+
+**vasco_da_gama[determined]**: Demand for Asian spices keeps growing, and trade keeps expanding with it. But the Ottoman Empire is rising in the Middle East, and the overland route through the Mediterranean is about to be completely cut off. So — [firmly] if the land route is closed... then we go by sea!
+
+[00:01:31:10 - 00:01:38:14]
+**kid[excited]**: And so began the Age of Discovery, starting right here in Europe! Portugal was the one to take the lead.
+
+[00:01:38:14 - 00:01:43:04]
+**vasco_da_gama[bold]**: We'll sail south around Africa and head straight for India!
+
+[00:01:43:04 - 00:01:48:15]
+**vasco_subordinate_a[exhausted, muttering]**: Ugh... because of the Ottomans, we have to take this insanely long way around...
+
+[00:01:48:15 - 00:01:56:02]
+**kid[neutral]**: And so they explored the western coast of Africa, reached the Cape of Good Hope at its southern tip... and finally —
+
+[00:01:56:02 - 00:02:11:13]
+**vasco_da_gama[triumphant, shouting]**: Yes!! We've finally reached Calicut, India!
+
+**vasco_subordinate_a[celebrating]**: You did it, Vasco da Gama, sir!
+
+**vasco_da_gama[smug]**: Heh... now the spice trade belongs to Portugal, and Portugal alone.
+
+[00:02:12:16 - 00:02:17:29]
+**kid[neutral]**: Around the same time Portugal was charting its route to India, a man in Spain showed up with one audacious pitch.
+
+[00:02:19:00 - 00:02:27:11]
+**columbus[confident]**: Queen Isabella... while Portugal struggles around the southern tip of Africa, I intend to cross the Atlantic heading due west — and reach the Indies that way.
+
+[00:02:27:11 - 00:02:34:05]
+**isabella[amused, intrigued]**: West, across the Atlantic, instead of the long way around... Hmm. How interesting. Very well, Columbus — go ahead and try it.
+
+[00:02:34:05 - 00:02:38:13]
+**kid[neutral]**: With his proposal approved, Columbus set out to cross the Atlantic.
+
+[00:02:38:13 - 00:02:43:19]
+**columbus_subordinate_a[uneasy]**: Sir Columbus... we've been rowing for three days and three nights now, and there's nothing in sight...
+
+[00:02:43:19 - 00:02:52:28]
+**columbus[stern, resolute]**: Not yet. It's only been three days. Don't panic. India lies west of Europe — it has to. It must.
+
+[00:03:00:25 - 00:03:00:25]
+**kid[grim]**: But a week passed... two weeks... a month... and still, nothing appeared on the horizon.
+
+[00:03:00:25 - 00:03:12:25]
+**columbus_subordinate_a[panicked, breaking down]**: Sir Columbus... I feel like I'm losing my mind... Is this really the right route? We're out of food, out of everything... rowing through this pitch-black sea, night after night... it's like something has taken hold of us...
+
+[00:03:14:24 - 00:03:18:01]
+**columbus[desperate, trembling]**: There has to be... there has to be land out there... India is there. Believe it...
+
+[00:03:18:01 - 00:03:28:07]
+**kid[tense, building suspense]**: For over two more months, the dark, empty voyage continued, with no land in sight anywhere... But then — [long pause] — at last —
+
+[00:03:28:07 - 00:03:40:08]
+**columbus[overjoyed, shouting]**: L-l-land! Land ho!!
+
+**columbus_subordinate_a[ecstatic]**: We've finally found India!!
+
+**columbus[triumphant, shouting]**: We did it!! We've found the route to India!!
+
+[00:03:40:08 - 00:03:50:26]
+**kid[neutral]**: News that Columbus had reached India by sailing west sent shockwaves across the world, and Europe was swept up in a sudden, massive westward exploration boom.
+
+[00:03:50:26 - 00:04:01:18]
+**amerigo_subordinate_a[aggressive]**: So this is India, huh! Oh? These natives — this land belongs to Spain now! There's natives — so-called "Indians" — everywhere, here and there! Let's drive them out, one after another!
+
+**amerigo[thoughtful]**: Hm...?
+
+[00:04:01:18 - 00:04:03:24]
+**amerigo_subordinate_a[concerned]**: Amerigo, sir? What's wrong? You look lost in thought...
+
+[00:04:05:00 - 00:04:23:19]
+**amerigo[puzzled]**: It's just... Columbus called this place India, so I assumed it was India too. But... this coastline keeps stretching south, way further than it should... This is... wait... could it be...
+
+**amerigo_subordinate_a[curious]**: Huh? What's going on?
+
+**amerigo[stunned]**: This isn't India at all... this is an entirely new continent!
+
+[00:04:23:19 - 00:05:17:07]
+**kid[neutral]**: And so, what Columbus had believed to be India turned out to be a brand-new continent — and it was named "America," after Amerigo Vespucci. Through Portugal and Spain's Age of Discovery, the first circumnavigators of the globe emerged, and the world began to interconnect. Both Portugal and Spain went on to seize territory across the globe, not just opening trade routes, but taking the first steps toward European colonization of the wider world. Meanwhile, around this same period, in inland Florence — once a key waypoint along the old Crusader routes — finance and banking were flourishing. And there, a noble family rose to prominence: the Medici. It was the Medici family that would go on to give birth to the Renaissance.
+
+**pope_leo_x[cynical, amused]**: The Crusades brought the Church crashing down... but, heh, I suppose we owe it some thanks — all sorts of fascinating new art has come out of it because of that. We, the Medici, shall continue to patronize these bold new artists.
+
+[00:05:18:16 - 00:05:26:23]
+**pig[confused]**: Wait, huh? Why would the Church losing its authority because of the Crusades somehow lead to a boom in artists? I don't get the connection at all...
+
+[00:05:27:27 - 00:06:21:29]
+**kid[explaining]**: Back then, Christianity was so dominant in Europe that it suppressed nearly all forms of thought and expression. For example, since Christ was considered sacred, depicting him in art was originally forbidden outright. Even later, when missionaries used images to teach Christianity to the Germanic peoples, there was still huge resistance to portraying God in a human form. On top of that, medieval Europe was an age of constant chaos — wars, plagues — and people clung to one idea above all else: divine protection. So scholarship, painting, architecture — everything revolved entirely around God, in a rigid, uniform way. But once medieval chaos finally settled and cities began to flourish again... combined with the Church's authority crumbling because of the Crusades... a new way of thinking emerged — one centered not just on God, but on humanity, embracing many different perspectives. This shift is what we call the Renaissance — literally, a "rebirth": the revival of ancient Greek and Roman culture, from before Europe had been entirely shaped by Christian doctrine. That's the true meaning of the Renaissance.
+
+[00:06:21:29 - 00:06:37:10]
+**pig[realizing]**: Ahh, I see... I always pictured the Renaissance as this gorgeous explosion of art and culture, but underneath all that, it also meant the authority that had been holding back artistic expression — the Church — was finally crumbling.
+
+[00:06:37:10 - 00:06:52:07]
+**kid[building tension]**: And so, as the Age of Discovery connected the world, and the Renaissance unleashed freedom of artistic expression, the Church's authority kept sinking lower and lower. And out of all that... came the Reformation.
+
+[00:06:52:07 - 00:07:13:29]
+**luther[bitter]**: They say the Crusades brought the Church down... and yet, even now, in the heart of the Middle Ages, the Catholic Church still commands near-absolute devotion from the faithful. [angrier] And meanwhile — its corruption keeps growing, and growing, and growing. And the worst of it all comes from one man: Pope Leo the Tenth, born into that filthy-rich Medici family.
+
+[00:07:15:01 - 00:07:45:02]
+**pope_leo_x[charismatic, sly]**: Everyone, if I may have your attention —
+
+**roman_a[curious]**: What is it, what is it?
+
+**pope_leo_x[smooth, salesman-like]**: Now, I know the Church has fallen on hard times, but — buy this, and... go to Heaven! Guaranteed! With this very document in hand, you'll be blessed with such happiness, you could embrace a woman in each arm. No question about it. [proudly] We are now offering this letter — an indulgence — for sale, on behalf of the Christian Church.
+
+[00:07:40:26 - 00:07:45:02]
+**roman_a[awestruck]**: Whoa! The Pope himself says I'm guaranteed to go to Heaven?! I absolutely need one of those!
+
+[00:07:45:02 - 00:07:51:11]
+**pope_leo_x_aide[snickering]**: Heh, these indulgences are selling like crazy... [laughs] Honestly, people are such fools.
+
+[00:07:51:11 - 00:08:13:24]
+**pope_leo_x[smug, chuckling]**: [laughs] Well, of course they are. Once they've bought one, they'll just relax and think, "Now I'm guaranteed Heaven — I can take it easy." [sharply, mocking] But that's exactly the wrong way to think! It's not about relaxing because Heaven's secured. It's about today — only today — and how hard you work today. God only watches what you do today!
+
+[00:08:15:00 - 00:08:25:26]
+**pope_leo_x_aide[laughing]**: Ha ha ha! Well, Your Holiness, either way, the Medici family is raking it in!
+
+**pope_leo_x[laughing]**: Ha ha, well... that we are. [chuckles darkly]
+
+**luther[furious]**: Those Medici bastards... this is outrageous! This cannot stand!!
+
+[00:08:27:00 - 00:08:29:17]
+**kid[neutral]**: The man who rose up against this was a German monk: Luther.
+
+[00:08:30:20 - 00:08:57:19]
+**luther[angry, resolute]**: The Holy Roman Empire here in Germany is so politically fragmented that far too many princes simply obey whatever Rome tells them. Because of that, this very land has become ground zero for selling these indulgences! How can this kind of corruption be allowed to continue?! [decisive] I will write out every last one of these outrages — ninety-five of them — and nail them to the church door for all to see!
+
+[00:08:58:25 - 00:09:06:04]
+**kid[neutral]**: Luther went even further, using the new technology of the printing press to translate the New Testament into German.
+
+[00:09:06:04 - 00:09:15:24]
+**luther[shouting, determined]**: I swear it — I swear it — I will take this Church back! There is no teaching more wrong than this!!
+
+[00:09:15:24 - 00:09:22:17]
+**kid[neutral]**: Because Luther's movement protested against the established Church, his followers came to be known as "Protestants."
+
+[00:09:23:18 - 00:09:33:11]
+**pope_leo_x[uneasy]**: Hmm... this Luther fellow's movement is no small matter...
+
+[00:09:28:25 - 00:09:33:11]
+**pope_leo_x_aide[worried]**: Ugh... we need to find some way to stop him, but... his momentum just won't quit.
+
+[00:09:33:11 - 00:10:12:05]
+**kid[building]**: Protestants like Luther, who openly defied the established Church, spread their influence rapidly throughout the Holy Roman Empire. Eventually, even the Empire itself was forced to compromise with the Lutherans and recognize freedom of religion. Luther's movement in Germany spread across the world — Calvin in Switzerland, the Church of England in Britain — and Protestant movements took root in country after country.
+
+**kid[reflective]**: So: the Crusades led to the Age of Discovery, the Renaissance, and the Reformation — and even as the world grew more interconnected, humanity's relationship with the one God of Christianity grew more and more complex, more layered, more human. And that complexity would go on to shape the very next era... the age of Absolute Monarchy.

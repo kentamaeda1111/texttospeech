@@ -1,0 +1,111 @@
+
+
+**kid[neutral]**: Britain, having seized dominance over world trade in the age of Absolute Monarchy, was about to change the entire course of history — and the human spirit itself — by igniting the Industrial Revolution. And out of all this, a new nation called America would be born.
+
+**pig[puzzled]**: Hmm... I don't really get it. How does Britain starting an Industrial Revolution change the whole world so dramatically? I can't picture it...
+
+**kid[explaining]**: Sometimes you don't learn these things by reading a textbook — you just have to experience it yourself. Go on, Guri — take a look inside!
+
+**pig[confused]**: Huh? What do you mean?? Wha— WHOOAAAA!!
+
+**factory_boss[gruff, barking]**: Oi, Guri — you awake?
+
+**pig[dazed]**: Uh... um... where am I...?
+
+**factory_boss[furious, shouting]**: What are you, half asleep?! We're making cotton cloth today — same as always!! You know the drill! Now GET MOVING!!
+
+**pig[terrified]**: EEEEK!!
+
+**kid[neutral]**: Inside the factory...
+
+**pig[muttering, tired]**: Oh right, right... cotton cloth again... Every single day... [noticing something] Hm? What's that over there...?
+
+**factory_boss[shocked, amazed]**: Wait a minute... it's weaving on its own...! What IS this thing... it's going ten times — no, a hundred times faster than we ever could...!
+
+**worker_a[calling out]**: We're out of thread!!
+
+**british_capitalist[gleeful, smug]**: Oh, magnificent... This is what the Industrial Revolution looks like... Hey — you lot! You're obsolete. You're fired, all of you! The age of machines starts NOW!
+
+**pig[exploding with rage]**: WHAT?! Are you KIDDING me?! What IS this machine?! It's stealing our jobs!! I'll smash the thing to pieces!!
+
+**factory_boss[joining in, furious]**: Yeah!! Smash it!! SMASH IT!! We're going to be out of work!!
+
+**british_capitalist[panicking, backpedaling]**: Oh dear, oh dear, oh dear — they're smashing everything!! Fine, fine! Everyone, everyone — I'm so sorry, I'm so sorry! I take back what I said about not giving you work — I'll give you all jobs right away! Come work as laborers and we'll figure this out together!
+
+**pig[relieved, grumbling]**: Why couldn't you just say that from the start... Well... at least I can breathe again. Sure, manual craftsmanship is gone — but at least I can still work!
+
+**kid[neutral]**: The rise of machines swept away the old way of working — manual craftsmanship — replacing it entirely. But the Industrial Revolution didn't stop there. It also created two vast, opposing classes: the capitalists and the laborers.
+
+**pig[exhausted, bitter]**: Ugh... I mean, "working" is one thing, but nineteen-hour days?! This is insane! I work and work and work, and my wages barely cover living expenses... Hey, you capitalist!! THIS ISN'T RIGHT!!
+
+**british_capitalist[sinister, gleeful]**: Hehehehe... Keep squeezing the workers dry and the wealth just keeps piling up...! Britain has cemented its place as "the workshop of the world." When we run short of thread, we just have India make more — import it, hand it to these near-slave laborers here in Britain, and then sell the finished goods back here AND back to India. That's how it works — the nation itself becomes a manufacturing machine, the colonies produce the raw materials, and the workers keep working. Hm — the Industrial Revolution really did change the whole world overnight!
+
+**pig[shouting with frustration]**: DAMN IT!! Down with the capitalists!!
+
+**pig[exhausted, coming home]**: ...I'm back... Ahh... I work and work, just to survive — it's like a rat race. Like I'm just running in the same wheel over and over... If only I'd gone with my brother when I had the chance... I wonder if he's doing okay over in America... Brother...
+
+**kid[neutral]**: After Columbus — representing Spain — had discovered America, Britain established the Virginia Colony, named after Queen Elizabeth I's nickname, the Virgin Queen. Thirteen colonies in total had been built up across the continent.
+
+**pig_brother[reflective]**: We came all the way to America seeking religious freedom — us Puritans, Calvinists driven out by the Church of England being forced on everyone back in Britain, and Catholics too... But everyone here has different beliefs and different dreams, so even with thirteen colonies, each one operates like its own separate country. We're all over the place... Would we have been better off staying in Britain after all...? ...I wonder how my brother's doing back home...
+
+**american_british_b[alarmed, shouting]**: Hey!! The French are attacking!!
+
+**pig_brother[furious]**: Damn it!! They've finally come!!
+
+**kid[neutral]**: The American continent had become a battleground between Britain and France in what was known as the French and Indian War — a fight over colonial territory.
+
+**pig_brother[urgent]**: This is no time for the thirteen colonies to be divided!!
+
+**american_british_b[rallying]**: That's right! We can't lose to France! We all came from Britain — let the thirteen colonies unite and fight together!!
+
+**kid[neutral]**: And so the thirteen colonies — all originally British — joined forces. Britain emerged victorious, seizing France's vast American colonial territory.
+
+**pig_brother[triumphant, cheering]**: We did it!! We gave it everything we had! Now we can grab those French colonies and really chase the American Dream!
+
+**british_homeland_man[awkward, clearing throat]**: Um... excuse me...
+
+**pig_brother[confused]**: ...Hm?
+
+**british_homeland_man[apologetic but firm]**: Well, I'm from Britain, you see, and... the war costs have been absolutely enormous... So, terribly sorry about this, but could you here in America contribute a little something in taxes?
+
+**pig_brother[stunned]**: T-t-taxes?!
+
+**pig_brother[reluctant]**: Hmm... well... I suppose it was our war too... Fine, I guess we don't have a choice...
+
+**british_homeland_man[cheerful]**: Oh, wonderful, thank you! In that case, we'll be placing taxes on sugar, coffee, and paper, if you don't mind!
+
+**pig_brother[grumbling]**: Sugar... coffee... and even the paper for our Bibles gets taxed?! Hmm... well, it was our war... I suppose we can't complain...
+
+**kid[neutral]**: But then...
+
+**pig_brother[exploding with fury, shouting]**: HEY!! The war is OVER — why are you STILL taxing us?! The British Parliament is passing law after law without a single American representative having any say — that is NOT acceptable!! NO TAXATION WITHOUT REPRESENTATION!! We're fighting back against Britain!!
+
+**kid[neutral]**: On top of all this, Britain was now attempting to monopolize the tea trade...
+
+**pig_brother[furious, shouting]**: ENOUGH IS ENOUGH!! First sugar, then coffee — and now you're coming after our TEA too?!
+
+**american_british_b[shouting]**: Hey!! A British tea shipment just arrived!!
+
+**british_homeland_man[cheerful]**: Hello, everyone in America! We've brought you some lovely tea that I know you all enjoy —
+
+**pig_brother[enraged, shouting]**: SHUT IT!! You know what you can do with your tea?! Take THAT, England — INTO THE BOSTON HARBOR!! GET OUT AND STAY OUT!!
+
+**british_homeland_man[horrified]**: No — my precious tea!!
+
+**british_homeland_man[rattled]**: These Americans are getting completely out of hand! Let's teach them a lesson!!
+
+**british_military[furious, charging]**: YEAH!! Those Americans think they can just do whatever they want!! Let's GO!!
+
+**washington[resolute]**: It's time. We declare independence from Britain!
+
+**pig_brother[hesitant]**: But Washington... that's BRITAIN we're talking about... How could we possibly win...?
+
+**washington[troubled]**: Hmm... that is the question...
+
+**france[quietly, stepping forward]**: ...Perhaps we could help?
+
+**washington[surprised]**: Hm...? You're — France!!
+
+**british_homeland_man[advancing, then stopping short]**: Right, America — you threw our tea into Boston Harbor and made fools of us — time to wipe that smirk off your face!! ...Wait. Is that — France?! They've got France backing them up! And — Russia is supporting America too?! And the people are completely united...!! ...This might actually be unwinnable...
+
+**kid[building to a close]**: And so, led by America's founding hero Washington, and sealed by the Treaty of Paris in which Britain officially recognized American independence, the United States of America was born — a republic, a democracy, with no king. Every nation we've seen so far was ruled by a monarch holding absolute sovereignty. But the American Revolution sparked citizen revolutions across the entire world. And the greatest of those revolutions was yet to come... the French Revolution.

@@ -1,0 +1,197 @@
+
+
+**kid[neutral]**: In early modern Europe, the era of Absolute Monarchy saw both external and internal forces within nations growing increasingly turbulent. Externally, countries kept waging wars and expanding through conquest. Internally, the Reformation was driving an accelerating split between Catholics and Protestants. Let's start by laying out the external timeline in chronological order. Spain — the world's most powerful nation — grew even stronger by marrying into Portugal's royal family. But then the Dutch revolted against Spanish rule, and Spain was defeated. France, seeing a weakened Spain, tried to move in — but was held back by surrounding nations. Meanwhile, the newly independent Netherlands took the lead in world trade. A nation from the north then stole Dutch technology and grew powerful as Russia. And then Britain picked a fight with the dominant Dutch — and won — taking the lead in world affairs. Germany, for its part, fragmented into Prussia and Austria. So why were nations shifting so dramatically? The answer lies in the internal religious conflict — the wars between Catholics and Protestants that kept tearing countries apart. Now let's trace the internal religious timeline. In early modern Western Europe, the Catholic Church held dominance — but its corruption drove Germany's Luther to fury, sparking a Protestant movement with a new interpretation of Christianity. Beyond Luther, Calvin in Switzerland also rose up against Catholicism. In early modern Europe, making money was socially condemned — but Calvin argued that accumulating wealth was perfectly acceptable, and his ideas spread rapidly among merchants and tradespeople. Calvinism spread beyond Switzerland — to the Netherlands, to England as Puritanism, and to France as Huguenots — taking root across Western Europe as a Protestant movement. In England, meanwhile, the king wanted a divorce, but Catholicism forbade it — so he established the Church of England as a new denomination, creating yet another strand of Protestantism alongside Calvinism. So while Protestantism was rising to challenge Catholicism across Western Europe, Eastern Europe retained Greek Orthodoxy — the same branch as Catholicism in origin — which took root in Russia and eventually evolved into Russian Orthodoxy. Understanding all of this internal religious movement makes the external timeline of the Absolute Monarchy era much easier to follow. Let's now walk through how each nation moved — and what religious shifts, what Protestant movements, were happening inside each one at the same time.
+
+**spanish_citizen_father_bob[casual, calling out]**: Hey, Bob! How's the studying going?
+
+**spanish_citizen_bob[teenager, cheeky]**: spanish_citizen_bob[teenager, cheeky]: Daaad, seriously — they say too much screen time is bad for you. And too much "dad time" is even worse!
+
+**spanish_citizen_father_bob[laughing]**: Ha ha ha! Look at this kid, getting mouthy! [pause] Hm? What's that? [calling out] Hellooo, who is it?! [suddenly screaming] WHOA!!
+
+**spanish_citizen_bob[panicked]**: Dad?! What's going on?! Wh— wait... who are YOU?!
+
+**spanish_soldier[bold, authoritative]**: We are the Spanish Armada — the invincible fleet — sent by King Philip II of Spain to bring the entire world under Spanish control. You are hereby under our dominion. Spain, riding high on the Age of Discovery, had come to dominate the world. King Philip II went further still, marrying a Portuguese princess, and Spain grew larger and more powerful than ever, reaching the absolute height of its glory.
+
+**philip_ii[triumphant, boastful]**: Ha ha ha! It's not an exaggeration to say this entire planet belongs to Spain now. Including Spain and Portugal's colonies, the sun is shining on our territory at every hour of the day. That's why Spain is now called "the empire on which the sun never sets." Now then — shall we march on England?
+
+**spanish_soldier[confident]**: Understood — England it is! We're off — WHOA! Your Majesty Philip II... even the Invincible Armada couldn't beat England...
+
+**philip_ii[shocked]**: Wh-what?! Even the Armada was defeated?! What on earth is happening in England?! ...Well. Let's stay calm. Spain still holds an enormous amount of territory. For now, the most important thing is to consolidate control over these lands — and that means advancing Catholic authority even further.
+
+**dutch_a_and_b[defiant, shouting]**: Hey, Spain!
+
+**philip_ii[dismissive]**: Hm? Who are these people?
+
+**dutch_a[defiant]**: We're Dutch, we are!
+
+**dutch_b[defiant]**: Catholic this, Catholic that — there are all kinds of teachings out there, and we Dutch are going with Calvinism!
+
+**philip_ii[laughing, condescending]**: Ha ha ha! What's this? A tiny little country like the Netherlands daring to defy the great Spain? And on top of that, believing in Calvinist teachings — that money-grubbing Protestant nonsense? Absolutely unacceptable.
+
+**dutch_a[stubborn]**: Shut it! When we say we're doing something, we do it!
+
+**philip_ii[patronizing, laughing]**: Ha ha ha ha. It seems a little country like the Netherlands doesn't quite understand what it's up against with Spain's might. Let me teach you a painful lesson, little ones!
+
+**kid[neutral]**: Spain had every advantage — yet the Dutch resistance held firm, and the conflict dragged on for over 20 years. And then, astonishingly, the Netherlands won. The Dutch declared independence from Spanish rule.
+
+**philip_ii[devastated]**: To think... not only England, but the Netherlands of all places... Spain is finished...
+
+**dutch_a[ecstatic, shouting]**: We did it! We beat Spain! Right then — let's build the East India Company and take over world trade from here!
+
+**kid[neutral]**: And so the Netherlands established a company granted a monopoly on trade with India and Asia, and went on to lead global commerce.
+
+**spanish_soldier[remorseful]**: Damn it... Your Majesty Philip II... I'm so sorry... We were supposed to bring the world under Spanish control... The Armada has nothing but regrets... Looking back, it all started when we attacked England... The moment we lost to England's queen, Elizabeth I...
+
+**kid[neutral]**: The ruler of England at the time the Spanish Armada was defeated was Queen Elizabeth I.
+
+**english_a[adoring, shouting]**: Wow! That's our Virgin Queen!
+
+**english_b[adoring]**: We love you, Virgin Queen!
+
+**english_c[adoring, shouting]**: I love you, Virgin Queen! I love you!
+
+**pig[confused]**: Wait — why does everyone call the Queen of England the "Virgin Queen"?
+
+**kid[explaining]**: Elizabeth I was beloved by her people — but she absolutely refused to marry. That's because both her mother and her sister had suffered tremendously as a result of marriage and royal engagements. Having witnessed so much heartbreak through matrimony, she remained single her entire life — and earned the nickname "Virgin Queen." The Tudor dynasty under Elizabeth I was adored by the people, but after her death, with no husband and no heir, England fell into turmoil. The Stuarts rose to power next, and their king pushed the Church of England hard — banning both Catholicism and the Puritans, England's name for the Calvinist movement. On top of that, this king kept raising taxes, and when Parliament started pushing back, he simply dissolved it. And so England split in two: the Royalists, loyal to the Church of England, on one side; and the Parliamentarians — the Puritans, the Calvinist faction — on the other.
+
+**parliament_member_a[furious]**: This is outrageous — that damn English king... Restricting religion to the Church of England? Raising taxes left and right? God, I miss Elizabeth I...
+
+**cromwell[quietly seething]**: Unforgivable, isn't it...
+
+**parliament_member_a_and_b[eager]**: Oh! Cromwell, sir!
+
+**cromwell[resolute]**: Then let us, the Parliamentary faction, take down this king of ours.
+
+**parliament_member_a[excited]**: Yeah! Great idea, Cromwell! Let's do it!
+
+**kid[neutral]**: And so Cromwell led the Parliamentary forces in overthrowing and executing the King of England. This became known as the Puritan Revolution, and England entered an era of republican rule — a nation without a king.
+
+**cromwell[confident]**: From here on, this is England's era. Hm? Who's that over there?
+
+**dutch_a[boisterous]**: Trade is booming! The seas belong to the Netherlands!
+
+**cromwell[narrowing eyes]**: What's that?
+
+**parliament_member_a[irritated]**: Those are the Dutch, sir... Got a bit full of themselves ever since they won independence from Spain...
+
+**cromwell[calculating]**: Hmm... the Dutch, eh? Insufferable lot... Let's provoke them, crush them, and have England take the reins of world trade.
+
+**dutch_a[shocked, shouting]**: What's this?! England's coming at us?! Whoa — we lost!!
+
+**kid[neutral]**: And so England, having defeated the Netherlands, went on to lead global trade.
+
+**parliament_member_a[enthusiastic]**: England has no king... and yet we're strong enough to lead the world. This is exactly what we wanted, Cromwell, sir!
+
+**cromwell[suddenly sharp, furious]**: Hm? "Cromwell, sir"? Who exactly do you think you're talking to?! It's "Lord Cromwell"! Got it?! And you lot in Parliament — you never shut up! Dissolved! Parliament is dissolved! Lord Cromwell rules this nation now!
+
+**parliament_member_a[horrified]**: Nooo! This is terrible! In the end Cromwell's gone and turned into a dictator just like a king!
+
+**kid[neutral]**: England descended into chaos afterward. After Cromwell's death, the Parliamentarians were left to think things through.
+
+**parliament_member_a[exhausted, reflecting]**: Cromwell's reign is finally over... But honestly, whether it's a king or a Parliamentary leader like Cromwell, whoever ends up on top just turns into a dictator and dissolves Parliament on us... What on earth are we supposed to do... I suppose we have no choice but to try something drastic.
+
+**kid[neutral]**: And then Parliament made a stunning move — they wrote a letter to the very Netherlands they had defeated, asking the Dutch to become King of England.
+
+**dutch_a[surprised, then amused]**: You lot beat us to a pulp — and now you want us?! ...Well, I suppose having the Dutch governor become King of England isn't a bad deal. I'll go! Hey, England! You want me as your king?! Fine — I'll be your king!
+
+**parliament_member_a[grateful]**: Thank you very much. Now, before we proceed — there's one promise we need you to make.
+
+**dutch_a[wary]**: A promise? What kind of promise?
+
+**parliament_member_a[firm]**: Declare that Parliament holds greater authority than the King of England.
+
+**dutch_a[flustered]**: Wait — I just became king, and you're making me declare that you lot in Parliament outrank me?!
+
+**kid[neutral]**: And so the Dutch-born King of England was made to declare that Parliament held greater authority than the crown. This declaration became known as the Bill of Rights, and since no blood was shed in the process, it came to be called the Glorious Revolution. From this point on, Parliament would govern England.
+
+**pig[thoughtful]**: I see... But at the root of it all, it was the king pushing the Church of England so hard that got the Puritans — the Calvinist faction — angry in the first place, right?
+
+**kid[neutral]**: Exactly. And Calvinism's impact in this era of Absolute Monarchy wasn't limited to England — the exact same thing was playing out in France.
+
+**kid[neutral]**: In France too, the Catholic-believing nobility had been infiltrated by Calvinism — called Huguenots in France — splitting the nobility between Catholic and Huguenot factions, plunging the country into a prolonged and muddy civil war. The king sided with the Catholics, while much of the nobility sided with the Huguenots, and the fighting dragged on. Gradually the nobles' power weakened... and into that vacuum stepped King Louis XIV.
+
+**louis_xiv[softly, sorrowful]**: Everyone looks... so exhausted...
+
+**french_a[desperate]**: Your Majesty Louis XIV... you are our only hope...
+
+**louis_xiv[gentle]**: My people... you have fought too long.
+
+**french_b[tearful]**: Only you can save us, Your Majesty...
+
+**french_c[tearful]**: Your Majesty Louis XIV...
+
+**french_d[sobbing]**: Your Majesty! Your Majesty Louis XIV!
+
+**louis_xiv[moved]**: My people...
+
+**french_d[crying]**: Your Majesty...
+
+**louis_xiv[long pause, then suddenly, grandly]**: L'état, c'est moi — I AM the state!!
+
+**kid[neutral]**: With none around him daring to challenge his word, Louis XIV ushered in the absolute pinnacle of absolute monarchy.
+
+**louis_xiv[grandiose]**: We shall build the Palace of Versailles!
+
+**french_a[alarmed]**: The cost is insane, Your Majesty!
+
+**louis_xiv[imperious]**: Then we shall raise taxes!
+
+**french_a[anxious]**: The people are getting angrier and angrier...
+
+**french_b[worried]**: What's going to become of this country...
+
+**louis_xiv[scheming]**: Oh? Spain — once the most powerful nation on earth under Philip II — has been badly weakened ever since the Dutch broke free... Now is the moment to strike Spain! Charge!!
+
+**surrounding_nations[furious, shouting]**: Oh no you don't, France!!
+
+**kid[neutral]**: The War of Spanish Succession dragged on for twelve years, and France gradually sank into financial crisis.
+
+**french_a[desperate]**: Your Majesty Louis XIV... the people simply cannot take any more!
+
+**louis_xiv[refusing to yield]**: The people won't follow?! It's because we haven't pushed Catholicism far enough! In that case... we shall ban the Huguenots!!
+
+**french_a[exploding with rage, shouting]**: Louis XIV!! ENOUGH!! What are you doing?! This has gone too far!!
+
+**kid[neutral]**: This financial ruin, combined with all that had come before, set France on a course toward what would become the French Revolution.
+
+**pig[exhaling]**: Wow... so once again, it's Calvinism driving an entire nation's history...
+
+**kid[reflective]**: In the Netherlands, in England as Puritanism, in France as Huguenots — in every case, resistance against Catholicism was the force reshaping nations. In that sense, the same upheaval was tearing apart Germany — the very birthplace of Protestantism, where Luther had first appeared. Germany, under the banner of the Holy Roman Empire, had been the heart of Catholicism — yet it had also accepted Lutheranism. And that combination meant...
+
+**hre_citizen_a_catholic[agitated]**: We in the Holy Roman Empire must stand firm as Catholics — that's who we are!
+
+**hre_citizen_b_lutheran[angry]**: What?! Are you serious?! I'm a Lutheran! Get your filthy Catholics out of here!
+
+**hre_citizen_c_catholic[furious]**: Did you just insult Catholics?! Fine — we'll join forces with Catholic Spain and drive you out!
+
+**hre_citizen_d_lutheran[shouting]**: Oh yeah?! Then we'll bring in Denmark and Sweden! Come on then, you lot!!
+
+**hre_citizen_a_catholic[shouting]**: You want a fight?!
+
+**hre_citizen_b_lutheran[shouting]**: What was that?!
+
+**hre_citizen_c_catholic[shouting]**: Come on then!!
+
+**hre_citizen_d_lutheran[shouting]**: Let's go!!
+
+**kid[grim]**: And so Germany was plunged into the greatest war of the 17th century. When it was over, Germany's population had been reduced by one third — it was a catastrophic conflict. The Holy Roman Empire became an empire in name only, effectively dismantled. Each of the princes was recognized as ruler of his own independent state. And out of those independent states, two powers rose to prominence: Prussia and Austria. Prussia emerged as a militaristic powerhouse; Austria was the distinguished seat of the Habsburg dynasty, long at the heart of the Holy Roman Empire. These two powers — military Prussia and aristocratic Austria — clashed repeatedly, drawing in both England and France, and ultimately Prussia prevailed, cementing itself as a formidable military state.
+
+**pig[sighing]**: So Protestants and Catholics tore Western Europe completely apart...
+
+**kid[neutral]**: But here, a country unlike any of the others appeared. The bear of the north — Russia. Unlike the nations we've covered so far, Russia had been deeply shaped not by Catholicism but by Russian Orthodoxy — which grew out of Greek Orthodoxy, the branch that had split from Catholicism long before. Russia had never been torn in two by the kind of religious warfare that scarred Western Europe.
+
+**peter_i[thoughtful]**: In Russia, religion never descended into chaos, so both political and religious power are fully concentrated in the hands of the tsar. But the moment you step outside... the West is modernizing at a breathtaking pace.
+
+**russian_a[excited]**: Your Majesty Peter I! The mighty Spain — apparently defeated by tiny little Netherlands!
+
+**dutch_a[triumphant]**: We did it! We beat Spain!
+
+**peter_i[alarmed, then resolute]**: What?! That tiny Netherlands beat Spain?! ...Damn. Western modernization is absolutely essential.
+
+**russian_a[suggesting]**: In that case, Your Majesty, shall we send Russian spies into the West to learn their secrets?
+
+**peter_i[determined]**: No — I'll go myself. Disguised as a carpenter, I'll slip into the Netherlands and steal their technology firsthand.
+
+**russian_a[astonished]**: Your Majesty will go in person?! ...I am truly in awe.
+
+**kid[building]**: The result of this relentless drive to modernize was a vastly expanded Russia — which attacked Sweden and won, securing Baltic coastline territory where Peter built Saint Petersburg, bringing Russia dramatically closer to Europe. As we've seen throughout this era, following the Age of Discovery, Europe aggressively expanded outward and the world became interconnected. But this "interconnection" was, in truth, a one-way street — the expansion of European dominance. Following Spain into America came France and Britain, steadily pushing their control across the continent. European dominion spread further into Southeast Asia and India, and global trade kept expanding. And it would be Britain that would open the door to the next era... the Industrial Revolution.

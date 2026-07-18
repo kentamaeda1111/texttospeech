@@ -1,0 +1,73 @@
+
+
+**kid[neutral]**: Around the time Alexander the Great of Macedon was pushing eastward, on the Italian Peninsula in the west, Rome was rising. But early Rome had no king or emperor — it was a republic, run jointly by patricians and plebeians. During this period Rome kept expanding across the Italian Peninsula, growing its territory, and as a result the plebeians began demanding more rights for themselves.
+
+**roman_plebeian_a[determined]**: We're the ones risking our lives fighting for Rome — so we should have a bigger say in politics too!
+
+**kid[neutral]**: And so, under the Roman Republic, the rights of the plebeians kept expanding. But "equal" and "on good terms" are two very different things. Even though plebeians could now create laws themselves, it was still the patricians who administered and enforced them. Because the two classes had become equals in name only, the conflict between plebeians and patricians only deepened...
+
+**roman_plebeian_a[bitter, grumbling]**: Those damn nobles — no matter what laws we write, they just twist them to suit themselves anyway...
+
+**roman_patrician_a[contemptuous]**: Commoners, daring to write their own laws... how irritating.
+
+**kid[neutral]**: But even amid this internal class struggle, Rome had a rival it absolutely had to defeat: Carthage, a power across the Mediterranean.
+
+**roman_plebeian_a[fired up]**: Whoever controls the Mediterranean controls the world... Let's go — it's time to fight Carthage!!
+
+**kid[neutral]**: And so Rome and Carthage went to war for control of the Mediterranean — this conflict is known as the Punic Wars. There were three major clashes. In the first, Rome seized Sicily from Carthage.
+
+**roman_plebeian_a[triumphant, shouting]**: YES!! We've got our first province outside the Italian Peninsula!!
+
+**kid[neutral]**: But in the second war, a brilliant and audacious Carthaginian general appeared — Hannibal.
+
+**hannibal[calculating]**: A head-on attack is exactly what they expect... So instead — I'll cross from Spain over the Alps — with war elephants, no less — and strike straight at Rome!!
+
+**roman_plebeian_a[stunned]**: What an outrageous strategy...
+
+**kid[neutral]**: This bold, unexpected move pushed Rome to the very brink of destruction. But in the third and final war, a brilliant Roman general named Scipio emerged...
+
+**scipio[resolute]**: If Rome stays purely on the defensive, we'll never beat Carthage... This time, we go on the offensive — strike Carthaginian holdings in Spain and even the Carthaginian homeland itself!!
+
+**kid[neutral]**: And so Carthage was finally defeated, and Rome became the undisputed master of the Mediterranean.
+
+**pig[pleased]**: So now the Roman Republic controls the Mediterranean — smooth sailing from here, right?
+
+**kid[neutral]**: Actually, no — that's what makes Rome's history so interesting: things didn't go that smoothly at all.
+
+**pig[confused]**: Huh? What do you mean?
+
+**kid[neutral]**: Even though Rome had won the Punic Wars, the Republic actually stagnated afterward. The long Punic Wars had left Roman farmland devastated and useless. Meanwhile, the patricians used the war to expand their own landholdings, growing even richer by running large-scale plantations and selling cheap produce — leaving the poor with no way to compete.
+
+**roman_plebeian_a[furious]**: This is outrageous — those damn nobles... I never liked them... Time to take this class struggle to the next level!!
+
+**kid[neutral]**: And so, even though the Republic controlled the Mediterranean, Rome entered an age of civil strife. With no king to unify it, the people longed for a strong leader to bring order. That leader was Caesar.
+
+**caesar[diplomatic]**: The plebeians have really had it rough... But if I suddenly seize control of this country alone, that would be a dictatorship — so why don't the three of us govern together instead?
+
+**roman_plebeian_a[ecstatic]**: Caesar!! You're actually listening to us!
+
+**roman_plebeian_b[cheering]**: Go, Caesar!!
+
+**kid[neutral]**: And so the Roman Republic entered the age of the First Triumvirate, slowly drifting away from being a true republic. Caesar went on to conquer what is now France, expanding Roman territory, and his popularity became absolutely overwhelming. And then, finally, Caesar...
+
+**caesar[smug, chuckling]**: I mean... I'm way too popular for this shared-rule thing. Power-sharing is such a hassle — maybe I should just become king myself...
+
+**roman_plebeian_a[alarmed]**: No way — Caesar's gotten way too full of himself!
+
+**roman_plebeian_b[conspiratorial]**: We're taking Caesar down!
+
+**caesar[horrified, desperate]**: Wait — everyone around me is turning against me... Even you, Brutus?!
+
+**kid[neutral]**: And so Caesar, having grown too ambitious, was assassinated. Even after Caesar's death, Rome's civil strife continued. Caesar's adopted heir, Octavian, emerged victorious in the power struggle that followed.
+
+**octavian[calculating, to himself]**: Caesar got carried away calling himself king and nearly got assassinated for it... I need to be careful. I want supreme power — but the title should sound like I'm just a citizen's leader, not a monarch...
+
+**kid[neutral]**: To grant Octavian's wish, the Senate — the governing council of Rome —
+
+**senate[carefully]**: Shall we grant him the title of Augustus? This title is essentially that of an emperor — but calling him "emperor" outright would sound too much like a dictatorship. So instead, it's framed as "First Citizen" — someone who simply leads among equals. Supreme authority without openly admitting that's what it is. Anyway — we'll give Octavian the position he wants.
+
+**octavian[delighted]**: YES — I'm Augustus now!
+
+**pig[puzzled]**: He really went through a lot of hoops to get that title, didn't he...
+
+**kid[neutral]**: The thing is, many people in Rome desperately wanted to preserve the appearance of a republic. But the territory had grown so vast that it simply had to be governed by a single strong authority — and "Augustus" was the awkward compromise that resulted. Even so, in substance, this was already an emperor — and historians mark this as the transition point: from here on, it's no longer called the "Roman Republic" but the "Roman Empire." Under the Roman Empire, a 200-year era of peace followed. But during this period, one of the most famous figures in all of world history appeared: Jesus Christ.

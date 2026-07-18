@@ -1,0 +1,570 @@
+{
+  "entries": [
+    {
+      "speakerId": "alexander",
+      "voiceId": "KlyEVp7Cr4uWil0rM5Lq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "american_british_b",
+      "voiceId": "onwK4e9ZLuTAKqWW03F9",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "amerigo",
+      "voiceId": "wIXSd2QOwnI0ZGOZbVj2",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "amerigo_subordinate_a",
+      "voiceId": "j06nw9Co1V47P1pQkaG8",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "austria",
+      "voiceId": "nzeAacJi50IvxcyDnMXa",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "boniface_viii",
+      "voiceId": "KlyEVp7Cr4uWil0rM5Lq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "british_capitalist",
+      "voiceId": "bTrXJpbeuC5KgriLhQeC",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "british_homeland_man",
+      "voiceId": "bTrXJpbeuC5KgriLhQeC",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "british_military",
+      "voiceId": "KTAbPR4QFlhaTpde6md8",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "caesar",
+      "voiceId": "yowh82B72eMNrxcxHgBh",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "charlemagne",
+      "voiceId": "33TnQ4T1Fu1IUNLy4MCf",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "columbus",
+      "voiceId": "qQFoiN2eQXULODjD1SwL",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "columbus_subordinate_a",
+      "voiceId": "j06nw9Co1V47P1pQkaG8",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "commoner_a",
+      "voiceId": "I1T6PEfqPxl45yKRN4aS",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "commoner_b",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "commoner_c",
+      "voiceId": "I1T6PEfqPxl45yKRN4aS",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "commoner_d_female",
+      "voiceId": "1hIScOW98xkqE5ttC10C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "constantine",
+      "voiceId": "yowh82B72eMNrxcxHgBh",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "cromwell",
+      "voiceId": "qxjGnozOAtD4eqNuXms4",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "crusader_a",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "crusader_b",
+      "voiceId": "o86w79lw8Y208S2HjL2M",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "crusader_c",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "crusader_d",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "crusaders_cd",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "diocletian",
+      "voiceId": "s2wvuS7SwITYg8dqsJdn",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "dutch_a",
+      "voiceId": "ieEKJ5Ete0YAm4KU4CXK",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "dutch_a_and_b",
+      "voiceId": "ieEKJ5Ete0YAm4KU4CXK",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "dutch_b",
+      "voiceId": "ieEKJ5Ete0YAm4KU4CXK",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "eastern_patriarch",
+      "voiceId": "s2wvuS7SwITYg8dqsJdn",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "england",
+      "voiceId": "DfE5EkknFF950NR6OMui",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "english_a",
+      "voiceId": "llNlEi50DSCIEuoOIaH7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "english_b",
+      "voiceId": "llNlEi50DSCIEuoOIaH7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "english_c",
+      "voiceId": "llNlEi50DSCIEuoOIaH7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "factory_boss",
+      "voiceId": "M5E055lOUxMi0kJpGyE9",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "first_estate_rep",
+      "voiceId": "o86w79lw8Y208S2HjL2M",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "france",
+      "voiceId": "2h7ex7B1yGrkcLFI8zUO",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "frankish_a",
+      "voiceId": "gIvqZOUTPy4VbQwwKu9Z",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_a",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_b",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_c",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_citizen_a",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_citizen_b",
+      "voiceId": "I1T6PEfqPxl45yKRN4aS",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_citizen_female",
+      "voiceId": "1hIScOW98xkqE5ttC10C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "french_d",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "germanic_a",
+      "voiceId": "xfRDbYE20oCUK31ApW8C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "germanic_peoples",
+      "voiceId": "xfRDbYE20oCUK31ApW8C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "girondin",
+      "voiceId": "pB0wYnYoA5t7xU302lqw",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "greek_citizen_a",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "greek_citizen_b",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "gregory_vii",
+      "voiceId": "yowh82B72eMNrxcxHgBh",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "hannibal",
+      "voiceId": "Os2frcqCuUz8b9F93RuI",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "henry_iv",
+      "voiceId": "ZBjEfck3GpofRpP7YduB",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hre_citizen_a_catholic",
+      "voiceId": "nzeAacJi50IvxcyDnMXa",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hre_citizen_b_lutheran",
+      "voiceId": "xfRDbYE20oCUK31ApW8C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hre_citizen_c_catholic",
+      "voiceId": "nzeAacJi50IvxcyDnMXa",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hre_citizen_d_lutheran",
+      "voiceId": "xfRDbYE20oCUK31ApW8C",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hun_a",
+      "voiceId": "bFrjFL4nlpeYNwNRhXxq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "hun_b",
+      "voiceId": "bFrjFL4nlpeYNwNRhXxq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "indian_a",
+      "voiceId": "y6Ao4Y93UrnTbmzdVlFc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "isabella",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "italy",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "jesus",
+      "voiceId": "cdfQ4039m26btcsBkvxH",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "kid",
+      "voiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "knight_a",
+      "voiceId": "lkkYHYBn2tuMgVKAP9bx",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "knight_b",
+      "voiceId": "lkkYHYBn2tuMgVKAP9bx",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "knight_c",
+      "voiceId": "lkkYHYBn2tuMgVKAP9bx",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "knights_ab",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "louis_xiv",
+      "voiceId": "ouL9IsyrSnUkCmfnD02u",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "louis_xvi",
+      "voiceId": "dDpKZ6xv1gpboV4okVbc",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "louis_xvi_aide",
+      "voiceId": "I1T6PEfqPxl45yKRN4aS",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "luther",
+      "voiceId": "qsRYNVpXhNJiGXSfSkQ2",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "marie_antoinette",
+      "voiceId": "CKfuQaJKfvUG2Wtrda3Y",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "napoleon",
+      "voiceId": "MKHH3pSZhHPPzypDhMoU",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "napoleon_iii",
+      "voiceId": "MKHH3pSZhHPPzypDhMoU",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "octavian",
+      "voiceId": "KlyEVp7Cr4uWil0rM5Lq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "palestinian_a",
+      "voiceId": "i0b4Fz7rQWPwJzx6lp5D",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "parliament_member_a",
+      "voiceId": "llNlEi50DSCIEuoOIaH7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "parliament_member_a_and_b",
+      "voiceId": "llNlEi50DSCIEuoOIaH7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "peter_i",
+      "voiceId": "XjdmlV0OFXfXE6Mg2Sb7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "philip_ii",
+      "voiceId": "OhisAd2u8Q6qSA4xXAAT",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "philip_iv",
+      "voiceId": "N5NinGFVtJkZiWlQtdAw",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pig",
+      "voiceId": "BRruTxiLM2nszrcCIpz1",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pig_brother",
+      "voiceId": "6VgigPFWF0sNZy1BthVg",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pig_third_estate",
+      "voiceId": "BRruTxiLM2nszrcCIpz1",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pope",
+      "voiceId": "iLVmqjzCGGvqtMCk6vVQ",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pope_leo_x",
+      "voiceId": "vsxj8mTkgBSaMoGnPGc9",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "pope_leo_x_aide",
+      "voiceId": "iLVmqjzCGGvqtMCk6vVQ",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "prussia",
+      "voiceId": "nzeAacJi50IvxcyDnMXa",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_a",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_b",
+      "voiceId": "j06nw9Co1V47P1pQkaG8",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_patrician_a",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_plebeian_a",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_plebeian_b",
+      "voiceId": "R4Zv8YQNcHyNDZl0ViUG",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "roman_soldier_a",
+      "voiceId": "wIXSd2QOwnI0ZGOZbVj2",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "russia",
+      "voiceId": "XjdmlV0OFXfXE6Mg2Sb7",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "russian_a",
+      "voiceId": "Xh5OictnmgRO4dff7pLm",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "scipio",
+      "voiceId": "s2wvuS7SwITYg8dqsJdn",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "second_estate_rep",
+      "voiceId": "N5NinGFVtJkZiWlQtdAw",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "senate",
+      "voiceId": "wIXSd2QOwnI0ZGOZbVj2",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "spain",
+      "voiceId": "OhisAd2u8Q6qSA4xXAAT",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "spanish_citizen_bob",
+      "voiceId": "87n4zM8Wuy87vFILuKvE",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "spanish_citizen_father_bob",
+      "voiceId": "IP2syKL31S2JthzSSfZH",
+      "provider": "elevenlabs",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "speakerId": "spanish_soldier",
+      "voiceId": "nPijfmaNgvm5OSN4xM8H",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "surrounding_monarchies",
+      "voiceId": "nzeAacJi50IvxcyDnMXa",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "surrounding_nations",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "theodosius",
+      "voiceId": "KlyEVp7Cr4uWil0rM5Lq",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "third_estate_farmer_a",
+      "voiceId": "I1T6PEfqPxl45yKRN4aS",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "third_estate_worker_a",
+      "voiceId": "kiw9hkUW1gcPQwsQSs4e",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "vasco_da_gama",
+      "voiceId": "pgoedMoL7SCrpaX44PjD",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "vasco_subordinate_a",
+      "voiceId": "IpCcRCVYm2nsZJjBFn4H",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "washington",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "provider": "elevenlabs"
+    },
+    {
+      "speakerId": "worker_a",
+      "voiceId": "DfE5EkknFF950NR6OMui",
+      "provider": "elevenlabs"
+    }
+  ]
+}

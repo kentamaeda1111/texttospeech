@@ -1,0 +1,43 @@
+
+
+**kid[neutral]**: Let's go back 4,000 years to around 2000 BC. East of Italy lies a sea called the Aegean, and a civilization bloomed around it — known as the Aegean civilization. Over the next 1,300 years it kept growing, and by 700 BC the area around the Aegean was dotted with small independent states. Each of these was called a "polis" — a city-state. Think of it like New York City or New Jersey being its own independent country — that's how these city-states worked. Together, these city-states are known as Ancient Greece. Among them, Athens and Sparta were especially powerful, and both already had democratic political systems.
+
+**pig[casual]**: Democracy just means everyone takes part in politics together, right? That doesn't sound that special.
+
+**kid[explaining]**: By the standards of that era, it was absolutely incredible. Athens had already achieved something remarkably close to modern democracy 2,500 years ago — ordinary citizens voting directly on how their city was governed. Rome followed, but in practice it was dominated by the upper class and never quite reached that same level of true citizen participation. And here's the remarkable part: outside of Greece and Rome, it took the rest of the world over 1,500 years to catch up to what Athens had already figured out.
+
+**pig[impressed]**: Wow... when you put it that way, Athens really was way ahead of the curve...
+
+**kid[neutral]**: On top of that, in Athens slaves did almost all the labor, which left citizens with plenty of free time. That's part of why philosophy flourished there, and Athens built an extraordinarily advanced civilization. But then, to the east, a massive and terrifying power emerged — Persia. Persia set its sights on the Greek region and attacked.
+
+**greek_citizen_a[shocked]**: No way — you've got to be kidding!!
+
+**kid[neutral]**: The Greco-Persian Wars broke out — a fight that, on paper, looked completely unwinnable for the Greeks. Even so, the highly advanced Greek city-states, including Athens, banded together into an alliance and used brilliant tactics to defeat Persia. Ancient Greece flourished even more than before. But after beating Persia, the city-states began fighting among themselves, and Ancient Greece gradually declined. That's when Macedon rose up and took control of the weakened Greek territories all at once. The king who took the Macedonian throne after conquering Greece was Alexander the Great.
+
+**alexander[triumphant, bold]**: I've finally taken control of Greece, which surrounds the Aegean. But the one still bothering me is Persia to the east. Alright — let's push eastward all at once!!
+
+**kid[neutral]**: The brilliant Alexander the Great defeated the mighty Persian Empire and pushed his territory all the way to the edge of India. He also marched south from Greece and took Egypt as well. Alexander's conquests brought massive change to civilizations all across the world.
+
+**greek_citizen_b[cheering]**: YEAHHH!!
+
+**kid[neutral]**: Persian and Greek cultures blended together, giving rise to Hellenistic culture. In Egypt —
+
+**alexander[commanding]**: I shall found a city here — Alexandria!!
+
+**kid[neutral]**: Alexandria remains Egypt's second-largest city to this day. And in India —
+
+**indian_a[alarmed]**: After Alexander's invasion — we really need to unify India, or things are going to get very bad!!
+
+**kid[neutral]**: And so India's first unified state, the Maurya Empire, was born. Alexander the Great — who had such an enormous impact on the world — fell ill on his way back to Greece.
+
+**alexander[weakly, fading]**: I too... is this the end for me...
+
+**greek_citizen_b[desperate]**: My king... please name your successor... Who will be the next king of Macedon...?
+
+**pig[prompting]**: A king, huh... so the next king will be...
+
+**alexander[gathering his last strength]**: A king... yes... the next king will be... whoever is strongest...... whoever is strongest... is the next king...!!
+
+**greek_citizen_b[stunned, then erupting]**: Th-th-the strongest one... YEAHHHHH!!
+
+**kid[neutral]**: And so, even though Macedon seemed poised to unify the world, the lack of a clear successor led to chaos among Alexander's generals, and the empire quickly fell into decline. Meanwhile, around the same time that Alexander's Macedon was pushing eastward, an extraordinary city-state was rising to the west of Greece, in Italy. That city-state was the Roman Republic!!

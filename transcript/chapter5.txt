@@ -1,0 +1,60 @@
+
+
+
+kid: The Frankish Kingdom, founded by the Germanic peoples, eventually split apart due to internal conflict. This split alarmed the Pope once again — after all, the Church had just secured the Frankish Kingdom as a massive sponsor, and now, with it splitting up, the Church risked starting from scratch all over again. So the Pope decided to do the same thing he'd done with Charlemagne: crown the King of what is now Germany, declaring this German realm the "Holy Roman Empire."
+pope[weary]: Even after granting this crown, the Frankish Kingdom split apart anyway — and now even after crowning the Holy Roman Empire, it looks like it might split apart within Germany too. But every other power is weak as well, so really, there's no choice — we, the Catholic Church, will simply have to govern Western Europe ourselves.
+kid: And so the Catholic Church began collecting taxes from citizens across the whole of Western Europe, gaining near-absolute power. But power and money tend to corrupt — and the Catholic Church quickly became corrupt as well. The single biggest source of that corruption was the right of investiture — the power to appoint clergy. After all, the Church paid no taxes itself, yet taxes kept pouring in, everyone bowed and scraped before churchmen, and naturally everyone wanted to become a clergyman. That's when Pope Gregory VII sounded the alarm.
+gregory_vii[stern]: This won't do... The right of investiture, which has become this breeding ground for corruption, should belong to the Church alone. 
+kid: This alarmed the King of Germany, the Holy Roman Emperor Henry IV.
+henry_iv[nervous, pleading]: Pope Gregory... s-surely you'll still let me keep investiture rights too... It's only because I hold that power that I can keep any control over Germany at all...
+gregory_vii[cold, condescending]: Oh? Emperor Henry... defying the Pope, are we? In that case... you're excommunicated.
+henry_iv[defiant, scoffing]: Excommunication? Ha — who cares how high and mighty he thinks he is, what does excommunication even matter? Hmph, let's go home!
+knight_a[mocking]: Wait, wait, wait — you were just excommunicated by the Church, weren't you?
+knight_b[contemptuous]: Why would we listen to orders from trash like you?
+knight_c[dismissive]: Go home alone!
+henry_iv[shocked]: Wh— what?!
+kid: In this era, excommunication from the Church was essentially the same as being cast out of society entirely. No one would listen to Henry IV's orders anymore. And so, at Canossa Castle—
+gregory_vii[casual]: Hm, another cold winter this year. Quite a lot of snow falling, isn't there.
+henry_iv[pleading, distant]: Your Holiness, Gregory...! (distant voice)
+gregory_vii[curious]: Hm?
+henry_iv[crying, desperate]: Your Holiness, Gregory! I'm so sorry! Please forgive me! (in tears)
+gregory_vii[amused]: Well, well...
+gregory_vii[smug, mocking]: The King of Germany, barefoot in the snow, begging for forgiveness... ha, this is too good. Let's just watch for a while.
+henry_iv[desperate, sobbing]: Your Holiness, Gregory! I'm so sorry! Please!
+kid: This incident, played out in the snow, came to be known as the "Humiliation at Canossa," and it reaffirmed the immense authority of the Pope. Having gained such power in Western Europe, the Pope was riding high — but meanwhile, in the Eastern Roman Empire, the Byzantine Empire, something terrible was about to happen.
+eastern_patriarch[nervous, hesitant]: Your Holiness... sorry, sorry, this is genuinely hard to say...
+pope[concerned]: What is it, Patriarch? Why so flustered...
+eastern_patriarch[hesitant]: Well, um, it's just...
+eastern_patriarch[ashamed]: It's hard to say, but...
+eastern_patriarch[ashamed]: The Muslims have taken Jerusalem from us.
+pope[furious, shouting]: That is simply unacceptable! That's the Holy Land of Christianity! What were they thinking?! This will not stand — send the Crusaders at once to take Jerusalem back!
+kid: Jerusalem, the holy city of Christianity, had fallen into Muslim hands. In response, Western Europe sent the Crusades — seven of them in total. The First Crusade succeeded in retaking Jerusalem, but it was quickly lost to Muslim forces again. More crusades followed, but...
+crusader_a[exhausted, annoyed]: Ugh, Jerusalem is just too far away, honestly...
+crusader_a[tired]: Even if we take Jerusalem, it's too far to hold onto it for long...
+crusader_b[exhausted]: Yeah, way too far... ugh, I'm starving, I'm starving...
+kid: And so morale among the Crusaders kept sinking. After the First Crusade, the campaigns brought no real results — just failure after failure. Eventually...
+crusader_c[excited, proud]: Your Holiness! We've taken it back!
+pope[pleased]: Excellent! Well done! You've reclaimed Jerusalem!
+crusader_d[confused]: Huh? Jerusalem? What's that? What we actually captured was a city called Constantinople.
+pope[shocked]: Wait, what—
+pope[furious, shouting]: That's a city of the Eastern Roman Empire! What on earth have you done?! Excommunicated! You're excommunicated too!
+pope[shouting]: Excommunicated!!
+crusaders_cd[shocked]: Whoa!
+crusaders_cd[dismayed]: We got excommunicated!
+kid: This string of Crusader failures continued to chip away at the Pope's authority, and it was the Outrage of Anagni that sealed the decline. The central figure in the Outrage of Anagni was Pope Boniface VIII.
+boniface_viii[angry]: Hey, now, hold on!
+boniface_viii[furious]: Philip IV of France! Who gave you the right to tax the Christian Church?! The Church is exempt from taxation!
+philip_iv[dismissive, mocking]: What's that, Your Holiness? Tch, you're so annoying...
+boniface_viii[seething]: Annoying, am I?
+boniface_viii[stern, indignant]: Hey now, is that any way to speak to the Pope of Rome?
+boniface_viii[enraged, shouting]: If you won't listen to reason, I'll do it — I really will...! Excommunication! You're excommunicated! Excommunicated!
+philip_iv[cold, commanding]: Excommunication? Don't care. Hey — seize this old man!
+boniface_viii[panicked]: Wait, wait, wait! What's going on?! Let go! Let go of me! You're excommunicated too! Hey!
+boniface_viii[shouting, desperate]: Excommunicated! Excommunicated!
+philip_iv[annoyed, commanding]: This guy won't shut up... Does he really think he's still got the same standing the Pope had before the Crusades? Lock him up and rough him up a bit!
+knights_ab[obedient]: Yes, sir!
+boniface_viii[pained, shouting]: Ow! Excommunicated! Excommunicated!
+boniface_viii[shouting, fading]: Excommunicated!
+boniface_viii[weak, gasping]: Hah!
+kid: It's said that the Pope died from the sheer shock and humiliation of the incident shortly afterward.
+kid: With this, trust in the Catholic Church, already shaken by the failures of the Crusades, collapsed even further. And yet, though the Crusades were a major failure, they also brought Europe — which until then had viewed the world almost entirely through the lens of Christianity — into contact with Islamic culture, opening Europeans' eyes to a wider world. That encounter helped pave the way for the Renaissance.

@@ -1,0 +1,255 @@
+
+
+**kid[neutral]**: The French Revolution refers to the event in which King Louis XVI of France was publicly executed by guillotine before the people, marking France's transition to a republic without a king. As we discussed two episodes ago, two generations before Louis XVI came Louis XIV — the absolute peak of absolute monarchy. So why did France turn completely upside down in just two generations? And after kingless France emerged, Napoleon appeared and led the world in a single stroke. Who was Napoleon, and what did he do? After Napoleon was gone, what was the Vienna System that arose across Europe? And how did the collapse of that Vienna System plant the seeds of the First World War? Today we'll cover all four in one go: the citizens' revolution, the Napoleonic era, the Vienna System, and the republic that followed.
+
+**louis_xvi[troubled, sighing]**: I've taken the throne, but France is in a terrible financial crisis. Between the grandfather — Louis XIV — building the Palace of Versailles and the cost of sending troops to support the American War of Independence, we're completely out of money.
+
+**louis_xvi_aide[eager]**: Then let's raise taxes even further!
+
+**louis_xvi[exasperated]**: Are you an idiot?! Who goes around squeezing the commoners even harder?! At this point, I may have no choice but to tax the First and Second Estates as well...
+
+**kid[neutral]**: In France at the time, the First Estate — the clergy — and the Second Estate — the nobility — enjoyed special tax exemptions. Only the Third Estate — the commoners — kept having their taxes raised.
+
+**louis_xvi[formal, announcing]**: I hereby convene the Estates-General!
+
+**pig_third_estate[nervous]**: Oh... hello there...
+
+**first_estate_rep[dismissive, looking pig up and down]**: Hmm. Third Estate, are you? I can tell by the look of you.
+
+**pig_third_estate[annoyed]**: What's that supposed to mean...
+
+**louis_xvi[strained]**: As you all know, relying solely on the Third Estate — the commoners — is no longer sufficient to secure France's finances. I'm afraid we have no choice but to ask the First Estate clergy and the Second Estate nobility to contribute taxes as well!
+
+**first_estate_rep[indignant]**: Absolutely not — that is completely unacceptable...
+
+**second_estate_rep[offended]**: Exactly! We're only here in France because we're exempt from taxes, remember? What would even be the point of staying otherwise?!
+
+**first_estate_rep[conspiratorial, turning to second estate]**: Shall we — the clergy and the nobility — settle this matter by vote amongst ourselves?
+
+**second_estate_rep[agreeable, chuckling]**: Yes, let's. Sounds good to me, doesn't it? In that case, regarding the taxes... well, it's rather obvious, isn't it.
+
+**first_estate_rep[smugly]**: The Third Estate commoners will simply have to pay.
+
+**second_estate_rep[nodding]**: The Third Estate commoners will simply have to pay.
+
+**pig_third_estate[exploding with rage]**: WHAT?! What kind of assembly IS this?! This is outrageous!! In the end, the clergy AND the nobility just vote in their own favor — every single time!! That's IT!! I'm DONE with this assembly!!
+
+**second_estate_rep[laughing, dismissive]**: Ha ha ha — off to sulk somewhere, are we?
+
+**first_estate_rep[chuckling condescendingly]**: Oh, those Third Estate types — so hot-headed.
+
+**commoner_a[calling out]**: Hey, Guri — no point getting angry, where are you going?
+
+**pig_third_estate[furious, rallying]**: I'm FURIOUS!! Forget that assembly — it's worthless!! This tennis court will do just fine! Everyone — all you commoners — gather round!! You can hold an assembly ANYWHERE!! Right here, right now, on this tennis court — we swear to establish the National Assembly!! WE will decide how this country is run!!
+
+**commoner_b[excited]**: Yeah!! That's the spirit!!
+
+**commoner_c[fired up]**: Let's show those nobles what we're made of!!
+
+**louis_xvi[watching nervously]**: More and more commoners keep gathering... but forcibly stopping a National Assembly of the people... that doesn't sit right with me either... I do understand how they feel...
+
+**marie_antoinette[sharply]**: Louis?! What are you saying?!
+
+**louis_xvi[startled]**: Ah — Marie!!
+
+**marie_antoinette[furious]**: If you just let them carry on like that, the clergy and the nobility won't stand for it!! Suppress them — NOW!!
+
+**louis_xvi[flustered]**: Yes, yes — sorry, I'll do it right away!!
+
+**pig_third_estate[alarmed, shouting]**: They're cracking down on us!! And they're throwing us into prison one by one!! Fine — then let's storm the Bastille prison where they're locking us up!! The Bastille is also where they're stockpiling weapons!! LET'S GO!!
+
+**kid[neutral]**: And so the Bastille was stormed, and the flames of revolution rose over Paris.
+
+**louis_xvi[pale, shaken]**: Th-this is... this is bad.
+
+**pig_third_estate[urgent, to the crowd]**: Listen, everyone — do NOT try to kill the king! All we want is for the rights of us, the Third Estate, to be recognized!!
+
+**commoner_b[nodding]**: Right — the king himself isn't the real villain here... but we've got to make those nobles and clergy sit up and take notice.
+
+**commoner_c[agreeing]**: Yeah... and Louis XVI, when it comes down to it, he does seem to understand how we feel...
+
+**commoner_c[suddenly noticing something]**: Hmm... who's that sneaking around over there...?
+
+**louis_xvi[caught, horrified]**: Oh no — !!
+
+**commoner_c[stunned, then furious]**: Wait... is that... YOUR MAJESTY LOUIS XVI?! No, no, no, no — don't tell me... in all this chaos... Your Majesty was about to... RUN AWAY AND LEAVE US ALL BEHIND?!
+
+**kid[neutral]**: This attempt by Louis XVI to flee became known as the Flight to Varennes. The people's feelings toward their king shifted from trust to profound disappointment. The National Assembly drew up a constitution, dramatically curtailing the king's powers.
+
+**pig_third_estate[resolute]**: We've been calling ourselves the National Assembly ever since that tennis court — but from here on, let us rename ourselves the Legislative Assembly, operating under the rule of law.
+
+**girondin[confrontational]**: But hey — Guri! What do you and your lot actually think about Louis XVI? About the French monarchy? Don't tell me you're still willing to recognize the existence of a king?! We don't need a king at all!! Let the constitution govern the nation!!
+
+**pig_third_estate[reluctant, sighing]**: Ugh... any more royal authority... I think we're done...
+
+**kid[neutral]**: The Girondins, who advocated for a republic, were growing in power. And the flames of the French Revolution were now spreading outward — toward Austria.
+
+**pig_third_estate[alarmed]**: Hold on, Girondins!! Why aren't we keeping this contained within France — why are we attacking Austria too?!
+
+**girondin[exasperated, explaining]**: What?! Guri, do you not see what's happening?! Every single country surrounding France is a monarchy! They're all terrified of this citizen's revolution — the French Revolution — because it threatens their own thrones! That's why Austria has been secretly sending support troops to Louis XVI behind our backs! That's why WE keep getting attacked! And after the Flight to Varennes turned our feelings from trust to disappointment — now, with all this foreign war on top of it, all that's left toward Louis XVI and the monarchy is pure, burning rage!!
+
+**pig_third_estate[subdued]**: I... I see...
+
+**kid[building]**: The French Revolutionary Army — including the Girondins — kept pushing back against the surrounding monarchies' forces, and finally emerged victorious!! France declared the establishment of the republic. And that meant one thing for Louis XVI: execution.
+
+**girondin[triumphant, shouting]**: To the guillotine!! Louis XVI and Marie Antoinette — get up on that scaffold!!
+
+**commoner_a[cheering]**: Go on, go on!!
+
+**commoner_b[shouting]**: Off with their heads!!
+
+**commoner_c[jeering]**: Get on with it!!
+
+**girondin[laughing]**: The age of kings is OVER!! Ha ha ha ha ha!!
+
+**louis_xvi[quietly, to marie antoinette]**: A-are you alright, Marie...?
+
+**marie_antoinette[quietly, composing herself]**: Of course.
+
+**marie_antoinette[suddenly, stepping on someone's foot]**: Oh!
+
+**girondin[yelping]**: OW!! Watch where you're stepping!!
+
+**marie_antoinette[composed, dignified]**: Pardon me, sir — I did not mean to do it.
+
+**pig_third_estate[moved, quietly]**: Even now... in a moment like this... Marie Antoinette has the grace to think of others...
+
+**girondin[shouting]**: TO THE GUILLOTINE!!
+
+**kid[narrating somberly]**: With this public execution, France entered an era of republic — without a king. But what followed was chaos: each new leader turned to terror, was then executed himself; when power was spread out instead, no one could lead; governments kept weakening. As the French Revolution began to unravel, the surrounding monarchies saw their chance to crush it once and for all.
+
+**surrounding_monarchies[scheming, quietly]**: Heh heh heh... if France keeps getting stronger, our own thrones will be threatened... This kingless republic of France needs to be stamped out before it spreads any further...
+
+**pig_third_estate[desperate]**: Damn it... does France really need to bring back a king after all...?
+
+**commoner_b[excitedly]**: Well, there's someone out there who's been absolutely dominating in Italy and Egypt right now...
+
+**pig_third_estate[curious]**: Wait — someone who's been dominating? Who?
+
+**commoner_b[awestruck]**: They say his name is Napoleon.
+
+**commoner_a[cheering]**: Napoleon!!
+
+**commoner_d_female[cheering]**: Napoleon — you're incredible!!
+
+**commoner_b[chanting]**: Protect our France, Napoleon!!
+
+**napoleon[coolly observing]**: Hmm... what a strange country France is...
+
+**commoner_a[confused]**: Strange country...?
+
+**napoleon[thoughtful]**: Don't you think so? They hated their king so much they executed him — and yet the moment there's no king, they go looking for a leader. And now they're choosing a dictator and meekly submitting to his rule... A leader, I think, is someone who distributes hope.
+
+**commoner_a[struck]**: Someone who... distributes hope...?
+
+**napoleon[passionate, rallying]**: Yes. What the people of France need right now is hope. They are starving for it. And do you know what France's hope is, right now? A strong France!! That is the will of the nation!! Now — let us wage war, one after another!!
+
+**kid[neutral]**: Napoleon's land campaigns were victory after victory. He crushed the combined forces of Austria and Russia, defeated Prussia, and the Holy Roman Empire — which had existed in name only — was completely dissolved. France's territory expanded west to Spain and east to Poland.
+
+**commoner_a[in awe]**: Napoleon, sir!! The French Empire is truly complete!!
+
+**napoleon[sharp, dismissive]**: Fool!! We have yet to defeat that despicable England even once!! At this rate, nothing will change. Shall we make England suffer instead?
+
+**commoner_a[hesitant]**: M-make England suffer... how exactly?
+
+**napoleon[commanding]**: Issue the Continental Blockade — ban all trade with England across every nation in Europe! If they can't sell industrial goods and can't get food either, even England will be brought to its knees. Now then — you'll all comply, won't you?
+
+**prussia[nervous, sweating]**: W-well, of course, Your Highness... if that's what France commands... right?
+
+**austria[eagerly]**: Yes, yes — England can go ahead and collapse for all we care!!
+
+**spain[stiffly]**: N-Napoleon... whatever Napoleon says must be right...!!
+
+**napoleon[satisfied]**: Good, good. England is finished.
+
+**kid[neutral]**: But then —
+
+**russia[quietly, to england]**: Here you are, England... some grain.
+
+**england[relieved]**: You're always so kind, Russia...
+
+**russia[conspiratorially]**: Don't mention it. Napoleon's getting far too full of himself anyway...
+
+**napoleon[furious, catching on]**: Oi oi oi — Russia!! Why are you breaking the Continental Blockade right now?!
+
+**russia[panicking]**: Oh no!! He found out!! Run, run, RUN!!
+
+**napoleon[enraged, chasing]**: Get BACK HERE!! MOSCOW CAMPAIGN — MOVE OUT!!
+
+**russia[fleeing, shouting]**: Run, run, run, RUUUN!!
+
+**napoleon[chasing]**: WAIT!! RUSSIA — WAIT!!
+
+**russia[still running]**: RUN RUN RUN RUUUN!!
+
+**napoleon[still chasing]**: WAIT!! COME BACK HERE!!
+
+**napoleon[suddenly stopping dead]**: Ugh!! It's FREEZING!!
+
+**napoleon[dawning horror]**: Don't tell me...!!
+
+**kid[neutral]**: Russia had been secretly exporting grain to England, and France launched the Moscow Campaign as punishment.
+
+**england[cheering]**: YES!!
+
+**kid[neutral]**: Russia lured the French deep into the vast frozen north — then waited for winter, and launched a devastating counterattack.
+
+**napoleon[surrounded, shivering]**: It's... it's too cold... I'm surrounded...!!
+
+**commoner_a[horrified]**: N-Napoleon, sir — we've walked straight into a trap, haven't we...
+
+**napoleon[weakly]**: I... I suppose this is the end for me...
+
+**kid[somber]**: And so Napoleon's army, which had numbered 600,000 at the start of the Moscow Campaign, was reduced to just 5,000 survivors. A catastrophic defeat. The Napoleonic era was over.
+
+**kid[neutral]**: With Napoleon — who had dominated all of Europe — finally defeated, the European nations moved to wipe the slate clean: to erase everything Napoleon and the French Revolution had brought about, and return Europe to the world of kings that had existed before. This was called the Vienna System.
+
+**italy[nodding]**: Right, right — let's just say none of that ever happened, agreed?
+
+**prussia[relieved]**: Exactly — the citizens got a little too rowdy there... but first things first: let's restore the monarchy.
+
+**kid[neutral]**: And so France once again became a nation under a king's sovereignty. But...
+
+**pig_third_estate[outraged]**: Are you KIDDING me?! There's no going back to a king — not after everything!!
+
+**commoner_a[furious]**: Overthrow the king — NOW!! This country belongs to the people!!
+
+**kid[building]**: Across Europe in the 19th century, fierce movements for liberty and sovereignty erupted everywhere. With the memory of the French Revolution still vivid, citizens rose up, daring to hope that another revolution might succeed. The movement spread like wildfire across the entire continent. After the Vienna System, this wave of citizen uprisings across Europe came to be known as the "Spring of Nations." A mood of world-turning transformation had saturated Europe. And as a result, the Vienna System collapsed without a trace.
+
+**third_estate_farmer_a[relieved, exhaling]**: Phew... The Vienna System put a king back in France, but we managed to drive him out through revolution! At last — for the first time since Louis XVI was guillotined — a republic without a king has returned. Now then — let's run this country ourselves, as citizens.
+
+**third_estate_worker_a[eager]**: Alright — then first, we workers need access to land too. Let's build a socialist society where land and national resources are divided equally among everyone.
+
+**third_estate_farmer_a[alarmed]**: Wait — hold on. You workers might not own anything, but we farmers already have farmland! I am firmly against having our land nationalized without our consent!!
+
+**third_estate_worker_a[angry]**: What?! Then work WITH us, you idiot! Are you really saying it's fine as long as YOU'RE alright?!
+
+**third_estate_farmer_a[shouting back]**: That's rich coming from you — you'd just be profiting off our land!! This is outrageous!!
+
+**pig_third_estate[alarmed, watching]**: This is bad... When there was a king, conflicts like this between workers and farmers never got this out of hand because everyone was too busy resenting the king. But now, in a republic with no king, the divide between workers and farmers is deepening by the day — social unrest is growing out of control...!!
+
+**kid[neutral]**: And here, a new figure appeared: Napoleon's nephew — Napoleon III.
+
+**napoleon_iii[addressing the crowd]**: Listen, everyone — farmers, workers — there's no need for either of you to be fighting! France is weak right now — that's the real problem! We must restore the strong France of my uncle Napoleon! And to do that, we will actively wage war abroad!
+
+**french_citizen_a[cheering]**: Napoleon III!!
+
+**french_citizen_female[cheering]**: Surpass your uncle — go for it!!
+
+**french_citizen_b[chanting]**: Go, go — Napoleon III!!
+
+**kid[neutral]**: And so Napoleon III launched war after war — and won. His popularity soared.
+
+**french_citizen_a[cheering]**: (crowd cheers)
+
+**kid[neutral]**: But —
+
+**napoleon_iii[confident]**: Yes — France keeps getting stronger!
+
+**napoleon_iii[noticing something]**: Hmm? Prussia seems to be poking its nose into our affairs... Right then —
+
+**napoleon_iii[commanding]**: Attack Prussia!
+
+**napoleon_iii[suddenly panicking]**: Wh-wh-what?! What's happening?! We attacked Prussia and now not just Prussia but all the surrounding nations are attacking France at once!! NO — I've been CAPTURED!!
+
+**kid[neutral]**: Astonishingly, Napoleon III himself was taken prisoner by Prussia — a crushing, humiliating defeat. Prussia, riding this momentum, united with the surrounding nations and declared the German Empire. The rage of the French people was directed entirely at Germany — and this fury became the powder keg that would eventually explode into the First World War.

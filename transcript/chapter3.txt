@@ -1,0 +1,39 @@
+
+
+**kid[neutral]**: The Roman Republic, built through the combined efforts of patricians and plebeians, had grown so vast by the time it dominated the Mediterranean that it could no longer remain a republic. Octavian transformed it into the Roman Empire. And it was during this era of the Roman Empire that the most influential figure in all of world history appeared: Jesus. Jesus was born in Palestine, under Roman rule. At the time, Judaism was the prevailing religion in Palestine. Jesus didn't suddenly set out to spread a brand-new religion called Christianity — he was, first and foremost, a Jew himself. But he had deep doubts about the way Judaism was being practiced.
+
+**jesus[troubled, passionate]**: Palestine is not a rich land — many of its people are struggling and starving. And yet the Roman Empire imposes such oppressive rule on us Jews. People are already suffering from hunger — and on top of that, the Jewish priests keep preaching nothing but God's punishment for breaking the sacred laws. That cannot be right.
+
+**jesus[quietly, firm]**: God does not give punishment. God gives love.
+
+**palestinian_a[moved, rallying]**: That's right, that's right! We were already poor — then the Roman Empire's harsh rule made things even worse — and on top of THAT, the Jewish priests just keep saying harsh things. What Jesus is saying is the truth!
+
+**kid[neutral]**: This idea of love — something Judaism had never emphasized before — brought hope and salvation to the Jewish people. Jesus came to be known as the Messiah, or in Greek, "Christ." But this put the Jewish priests in an uncomfortable position: it looked as though their own followers were being drawn away by Jesus. The priests began to see Jesus as a threat. In the end, Jesus was crucified and executed.
+
+**pig[reflective]**: Hearing it like this — Christianity wasn't something Jesus himself set out to establish as a brand-new religion, was it.
+
+**kid[neutral]**: That's right. Jesus was, to the very end, simply one Jew among others. It was his disciples who took his teachings and spread them as what became known as Christianity. Starting from Palestine, it gradually spread throughout the Roman Empire. As Christianity spread, the Roman Empire entered the era of the Pax Romana — the Roman Peace — a 200-year period of stability. This wasn't stability for its own sake — it came about because a series of capable emperors governed well. But after the reign of Marcus Aurelius Antoninus — the last of these great emperors — came to an end, financial troubles and invasions by migrating peoples caused the empire's ability to govern to weaken. That's when Diocletian emerged.
+
+**diocletian[decisive]**: At this rate, the Roman Empire is going to fall apart. The first problem is that it's simply grown too large! I'll split the empire in two so it can actually be governed.
+
+**kid[neutral]**: And so Rome was divided into the Western Roman Empire and the Eastern Roman Empire, each ruled separately.
+
+**diocletian[frustrated]**: Even this still isn't enough to govern things properly. In that case — to assert true leadership — I'll have the emperor himself worshipped as a living god!
+
+**roman_soldier_a[hesitant]**: Um, Diocletian, sir... that said, Christianity has already spread throughout the empire and is absolutely everywhere by now...
+
+**diocletian[furious, shouting]**: Christianity?! Don't be ridiculous!! Crush it! Suppress it completely!!
+
+**kid[neutral]**: And so Diocletian had himself worshipped as a god, establishing absolute imperial authority through a system of outright autocratic rule. Under this, Christianity faced severe persecution. But even under persecution, the number of Christian believers kept growing. Because of this, by the time of Constantine, who succeeded Diocletian —
+
+**constantine[resolute]**: No more persecution — I'll grant Christianity official recognition!
+
+**kid[neutral]**: And so the Edict of Milan was issued, and Christianity gained official recognition. Then, under Theodosius — who succeeded Constantine —
+
+**theodosius[commanding]**: It's grown far too widespread already! I'm making Christianity the official state religion — and banning everything except Christianity!
+
+**kid[neutral]**: And so Christianity was established as the official religion of Rome. Christianity went from persecution, to official recognition, to becoming the state religion — and spread widely as a way to help stabilize the empire. And yet — the Western Roman Empire, already split off since the time of Diocletian, was destined to fall.
+
+**pig[alarmed]**: What on earth happened to the Western Roman Empire?!
+
+**kid[neutral]**: This is where the Germanic peoples invaded.
